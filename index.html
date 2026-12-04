@@ -1,1 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Aplikasi Komputer — Ridwan Maulana</title>
+  <style>
+    :root {
+      --bg-page: #f5f7fb;
+      --card-bg: #ffffff;
+      --card-border: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --accent: #3b49df;
+      --accent-hover: #2d38c7;
+      --hero-grad: linear-gradient(120deg, #1d5bd6 0%, #3b49df 52%, #5236d4 100%);
+    }
 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.55;
+    }
+
+    .hero {
+      background: var(--hero-grad);
+      color: #ffffff;
+      padding: 58px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4vw, 2.8rem);
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: -0.015em;
+    }
+
+    .hero .identity p {
+      color: rgba(255, 255, 255, 0.94);
+      font-size: 0.96rem;
+      margin: 3px 0;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 44px 20px 64px;
+    }
+
+    .section-title {
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 28px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 16px rgba(37, 65, 160, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: #93a5fd;
+      box-shadow: 0 10px 24px rgba(59, 73, 223, 0.12);
+    }
+
+    .card .label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 22px;
+    }
+
+    .btn-pdf {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background-color: var(--accent);
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-pdf:hover {
+      background-color: var(--accent-hover);
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--card-border);
+      background: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Portofolio Aplikasi Komputer</h1>
+    <div class="identity">
+      <p><strong>Ridwan Maulana</strong> • NIM: 25030630091</p>
+      <p>Matematika S1 (Kelas F) | Universitas Negeri Yogyakarta</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Kumpulan Tugas EMT</h2>
+    <p class="section-subtitle">Dokumentasi pembelajaran Euler Math Toolbox, LaTeX dan komputasi matematika.</p>
+
+    <div class="grid">
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 1</div>
+          <h3>Pengenalan Software</h3>
+          <p>Pengenalan perangkat lunak matematika, lisensi, dan kegunaannya.</p>
+        </div>
+        <a class="btn-pdf" href="TugasAplikom1_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 2</div>
+          <h3>Pengenalan EMT</h3>
+          <p>Antarmuka, perintah dasar, operasi aritmetika, variabel, dan fungsi.</p>
+        </div>
+        <a class="btn-pdf" href="TugasAplikom2_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 3</div>
+          <h3>Aljabar</h3>
+          <p>Operasi aljabar, persamaan, pertidaksamaan, matriks, dan vektor.</p>
+        </div>
+        <a class="btn-pdf" href="TugasAplikom3_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 4</div>
+          <h3>Plot 2D</h3>
+          <p>Visualisasi fungsi, kurva gabungan, dan plot parametrik/implisit.</p>
+        </div>
+        <a class="btn-pdf" href="TugasAplikom4_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 5</div>
+          <h3>Plot 3D</h3>
+          <p>Visualisasi permukaan, fungsi dua variabel, dan grafik tiga dimensi.</p>
+        </div>
+        <a class="btn-pdf" href="TugasAplikom5_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 6</div>
+          <h3>Kalkulus</h3>
+          <p>Limit, turunan, integral tentu/tak tentu, deret, dan multivariabel.</p>
+        </div>
+        <a class="btn-pdf" href="TugasAplikom6_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 7</div>
+          <h3>Geometri</h3>
+          <p>Titik, garis, segi banyak, irisan kerucut, jarak, luas, dan keliling.</p>
+        </div>
+        <a class="btn-pdf" href="TugasAplikom7_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 8</div>
+          <h3>Statistika</h3>
+          <p>Pengolahan data, data acak, statistika deskriptif, dan uji statistik.</p>
+        </div>
+        <a class="btn-pdf" href="TugasAplikom8_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    Ridwan Maulana • Matematika S1 • Universitas Negeri Yogyakarta
+  </footer>
+</body>
+</html>
