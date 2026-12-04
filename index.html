@@ -8,11 +8,14 @@
     :root {
       --bg-page: #f5f7fb;
       --card-bg: #ffffff;
-      --card-border: #e2e8f0;
+      --card-border: #c2c8f0;
       --text-main: #0f172a;
       --text-muted: #64748b;
       --accent: #3b49df;
       --accent-hover: #2d38c7;
+      --purple-soft: #eef2ff;
+      --purple-border: #c7d2fe;
+      --purple-text: #4338ca;
       --hero-grad: linear-gradient(120deg, #1d5bd6 0%, #3b49df 52%, #5236d4 100%);
     }
 
@@ -34,18 +37,19 @@
       color: #ffffff;
       padding: 58px 20px;
       text-align: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
     }
 
     .hero h1 {
       font-size: clamp(1.9rem, 4vw, 2.8rem);
       font-weight: 700;
       margin-bottom: 12px;
-      letter-spacing: -0.015em;
+      letter-spacing: -0.01em;
     }
 
     .hero .identity p {
       color: rgba(255, 255, 255, 0.94);
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       margin: 3px 0;
     }
 
@@ -82,20 +86,20 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      box-shadow: 0 4px 16px rgba(37, 65, 160, 0.05);
+      box-shadow: 0 6px 18px rgba(59, 73, 223, 0.06);
       transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
     .card:hover {
       transform: translateY(-3px);
-      border-color: #93a5fd;
-      box-shadow: 0 10px 24px rgba(59, 73, 223, 0.12);
+      border-color: var(--accent);
+      box-shadow: 0 12px 24px rgba(59, 73, 223, 0.12);
     }
 
     .card .label {
       font-size: 0.72rem;
       font-weight: 700;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--accent);
       margin-bottom: 8px;
@@ -111,24 +115,56 @@
     .card p {
       color: var(--text-muted);
       font-size: 0.9rem;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
-    .btn-pdf {
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .btn {
       display: block;
       text-align: center;
       text-decoration: none;
-      background-color: var(--accent);
-      color: #ffffff;
-      font-size: 0.88rem;
-      font-weight: 600;
-      padding: 10px 14px;
+      padding: 9px 14px;
       border-radius: 8px;
-      transition: background-color 0.2s ease;
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
-    .btn-pdf:hover {
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
       background-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--purple-soft);
+      color: var(--purple-text);
+      border: 1px solid var(--purple-border);
+    }
+
+    .btn-secondary:hover {
+      background-color: #e0e7ff;
+      border-color: #818cf8;
+    }
+
+    .btn-latex {
+      background-color: #f8fafc;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+    }
+
+    .btn-latex:hover {
+      background-color: #f1f5f9;
+      border-color: #94a3b8;
+      color: #0f172a;
     }
 
     footer {
@@ -161,7 +197,11 @@
           <h3>Pengenalan Software</h3>
           <p>Pengenalan perangkat lunak matematika, lisensi, dan kegunaannya.</p>
         </div>
-        <a class="btn-pdf" href="TugasAplikom1_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom1_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom1_Ridwan25030630091.docx" target="_blank">Unduh Dokumen DOCX</a>
+          <a class="btn btn-latex" href="eumat.sty" target="_blank">Unduh LaTeX</a>
+        </div>
       </article>
 
       <article class="card">
@@ -170,7 +210,11 @@
           <h3>Pengenalan EMT</h3>
           <p>Antarmuka, perintah dasar, operasi aritmetika, variabel, dan fungsi.</p>
         </div>
-        <a class="btn-pdf" href="TugasAplikom2_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom2_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom2_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
+          <a class="btn btn-latex" href="eumat.sty" target="_blank">Unduh LaTeX</a>
+        </div>
       </article>
 
       <article class="card">
@@ -179,7 +223,11 @@
           <h3>Aljabar</h3>
           <p>Operasi aljabar, persamaan, pertidaksamaan, matriks, dan vektor.</p>
         </div>
-        <a class="btn-pdf" href="TugasAplikom3_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom3_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom3_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
+          <a class="btn btn-latex" href="eumat.sty" target="_blank">Unduh LaTeX</a>
+        </div>
       </article>
 
       <article class="card">
@@ -188,7 +236,11 @@
           <h3>Plot 2D</h3>
           <p>Visualisasi fungsi, kurva gabungan, dan plot parametrik/implisit.</p>
         </div>
-        <a class="btn-pdf" href="TugasAplikom4_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom4_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom4_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
+          <a class="btn btn-latex" href="eumat.sty" target="_blank">Unduh LaTeX</a>
+        </div>
       </article>
 
       <article class="card">
@@ -197,7 +249,11 @@
           <h3>Plot 3D</h3>
           <p>Visualisasi permukaan, fungsi dua variabel, dan grafik tiga dimensi.</p>
         </div>
-        <a class="btn-pdf" href="TugasAplikom5_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom5_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom5_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
+          <a class="btn btn-latex" href="eumat.sty" target="_blank">Unduh LaTeX</a>
+        </div>
       </article>
 
       <article class="card">
@@ -206,7 +262,11 @@
           <h3>Kalkulus</h3>
           <p>Limit, turunan, integral tentu/tak tentu, deret, dan multivariabel.</p>
         </div>
-        <a class="btn-pdf" href="TugasAplikom6_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom6_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom6_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
+          <a class="btn btn-latex" href="eumat.sty" target="_blank">Unduh LaTeX</a>
+        </div>
       </article>
 
       <article class="card">
@@ -215,7 +275,11 @@
           <h3>Geometri</h3>
           <p>Titik, garis, segi banyak, irisan kerucut, jarak, luas, dan keliling.</p>
         </div>
-        <a class="btn-pdf" href="TugasAplikom7_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom7_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom7_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
+          <a class="btn btn-latex" href="eumat.sty" target="_blank">Unduh LaTeX</a>
+        </div>
       </article>
 
       <article class="card">
@@ -224,7 +288,11 @@
           <h3>Statistika</h3>
           <p>Pengolahan data, data acak, statistika deskriptif, dan uji statistik.</p>
         </div>
-        <a class="btn-pdf" href="TugasAplikom8_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom8_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom8_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
+          <a class="btn btn-latex" href="eumat.sty" target="_blank">Unduh LaTeX</a>
+        </div>
       </article>
     </div>
   </main>
