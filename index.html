@@ -6,12 +6,14 @@
   <title>Portofolio Aplikasi Komputer — Ridwan Maulana</title>
   <style>
     :root {
-      --bg-dark: #0d1624;
-      --card-bg: #162236;
-      --card-border: rgba(255, 255, 255, 0.08);
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --accent: #38bdf8;
+      --bg-page: #f4f7fb;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --blue-main: #2563eb;
+      --blue-hover: #1d4ed8;
+      --indigo: #4f46e5;
     }
 
     * {
@@ -22,144 +24,132 @@
 
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg-dark);
+      background-color: var(--bg-page);
       color: var(--text-main);
-      line-height: 1.65;
+      line-height: 1.55;
     }
 
     .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #113c44 55%, #162236 100%);
-      padding: 64px 20px;
+      background: linear-gradient(135deg, #1d4ed8 0%, #4f46e5 100%);
+      color: #ffffff;
+      padding: 58px 20px;
       text-align: center;
-      border-bottom: 1px solid var(--card-border);
-    }
-
-    .hero .tag {
-      font-size: 0.78rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: #67e8f9;
-      margin-bottom: 12px;
     }
 
     .hero h1 {
-      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
       font-weight: 700;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
     }
 
     .hero .identity p {
-      color: #e2e8f0;
-      font-size: 0.98rem;
+      color: rgba(255, 255, 255, 0.94);
+      font-size: 0.96rem;
       margin: 3px 0;
     }
 
     .container {
-      max-width: 1120px;
+      max-width: 1180px;
       margin: 0 auto;
-      padding: 48px 20px 72px;
+      padding: 44px 20px 64px;
     }
 
     .section-title {
       font-size: 1.55rem;
-      margin-bottom: 8px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text-main);
     }
 
     .section-subtitle {
       color: var(--text-muted);
+      font-size: 0.94rem;
       margin-bottom: 28px;
     }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
       gap: 20px;
-      margin-bottom: 56px;
     }
 
     .card {
       background: var(--card-bg);
-      border: 1px solid var(--card-border);
+      border: 1px solid var(--border);
       border-radius: 14px;
       padding: 22px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.2s ease, border-color 0.2s ease;
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
     .card:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
+      transform: translateY(-3px);
+      border-color: rgba(79, 70, 229, 0.35);
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.12);
     }
 
     .card .label {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
+      font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--accent);
+      color: var(--indigo);
       margin-bottom: 8px;
-      font-weight: 600;
     }
 
     .card h3 {
-      font-size: 1.12rem;
+      font-size: 1.2rem;
+      font-weight: 700;
       margin-bottom: 8px;
+      color: var(--text-main);
     }
 
     .card p {
       color: var(--text-muted);
       font-size: 0.9rem;
-      margin-bottom: 18px;
+      margin-bottom: 20px;
     }
 
-    .links {
+    .btn-group {
       display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      font-size: 0.86rem;
+      flex-direction: column;
+      gap: 9px;
     }
 
-    .links a {
-      color: #f8fafc;
+    .btn {
+      display: block;
+      text-align: center;
       text-decoration: none;
-      padding: 6px 12px;
+      padding: 9px 14px;
       border-radius: 8px;
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .links a:hover {
-      background: var(--accent);
-      color: #08121e;
+      font-size: 0.88rem;
       font-weight: 600;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
     }
 
-    .info-box {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 14px;
-      padding: 28px;
-      margin-bottom: 28px;
+    .btn-primary {
+      background-color: var(--blue-main);
+      color: #ffffff;
     }
 
-    .info-box h2 {
-      font-size: 1.3rem;
-      margin-bottom: 14px;
+    .btn-primary:hover {
+      background-color: var(--blue-hover);
     }
 
-    .info-box p {
-      color: #cbd5e1;
-      margin-bottom: 12px;
+    .btn-secondary {
+      background-color: #f8fafc;
+      color: #334155;
+      border: 1px solid #cbd5e1;
     }
 
-    .info-box ul {
-      padding-left: 20px;
-      color: #cbd5e1;
-    }
-
-    .info-box li {
-      margin-bottom: 8px;
+    .btn-secondary:hover {
+      background-color: #eef2ff;
+      border-color: #a5b4fc;
+      color: var(--indigo);
     }
 
     footer {
@@ -167,142 +157,125 @@
       padding: 24px;
       color: var(--text-muted);
       font-size: 0.85rem;
-      border-top: 1px solid var(--card-border);
+      border-top: 1px solid var(--border);
+      background: #ffffff;
     }
   </style>
 </head>
 <body>
   <header class="hero">
-    <div class="tag">Tugas Akhir Semester • Aplikasi Komputer</div>
     <h1>Portofolio Aplikasi Komputer</h1>
     <div class="identity">
       <p><strong>Ridwan Maulana</strong> • NIM: 25030630091</p>
-      <p>Program Studi Matematika S1 • Kelas F</p>
-      <p>Fakultas Matematika dan Ilmu Pengetahuan Alam • Universitas Negeri Yogyakarta</p>
+      <p>Matematika S1 (Kelas F) | Universitas Negeri Yogyakarta</p>
     </div>
   </header>
 
   <main class="container">
-    <h2 class="section-title">Daftar File PDF Hasil Akhir</h2>
-    <p class="section-subtitle">Kumpulan hasil pengerjaan tugas dan praktikum Euler Math Toolbox (EMT), LaTeX, dan Markdown.</p>
+    <h2 class="section-title">Kumpulan Tugas EMT</h2>
+    <p class="section-subtitle">Dokumentasi pembelajaran Euler Math Toolbox, LaTeX dan komputasi matematika.</p>
 
     <div class="grid">
       <article class="card">
         <div>
-          <div class="label">Tugas 1</div>
-          <h3>Pengenalan Perangkat Lunak Matematika</h3>
-          <p>Membahas nama perangkat lunak, pengembang, lisensi, fungsi, serta penggunaannya dalam bidang matematika.</p>
+          <div class="label">TUGAS 1</div>
+          <h3>Pengenalan Software</h3>
+          <p>Pengenalan perangkat lunak matematika, lisensi, dan kegunaannya.</p>
         </div>
-        <div class="links">
-          <a href="TugasAplikom1_Ridwan25030630091.pdf" target="_blank">Buka PDF</a>
-          <a href="TugasAplikom1_Ridwan25030630091.docx" target="_blank">DOCX</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="label">Tugas 2 • Pekan 2</div>
-          <h3>Pengenalan Software Euler Math Toolbox</h3>
-          <p>Pengenalan antarmuka, perintah dasar, operasi aritmetika, variabel, serta fungsi dalam EMT.</p>
-        </div>
-        <div class="links">
-          <a href="TugasAplikom2_Ridwan25030630091.pdf" target="_blank">Buka PDF</a>
-          <a href="TugasAplikom2_Ridwan25030630091.en" target="_blank">EN</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom1_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom1_Ridwan25030630091.docx" target="_blank">Unduh Dokumen DOCX</a>
         </div>
       </article>
 
       <article class="card">
         <div>
-          <div class="label">Tugas 3 • Pekan 3–4</div>
-          <h3>Penggunaan Software EMT untuk Aljabar</h3>
-          <p>Operasi aljabar, penyederhanaan, persamaan dan sistem persamaan, pertidaksamaan, bilangan kompleks, matriks, dan vektor.</p>
+          <div class="label">TUGAS 2</div>
+          <h3>Pengenalan EMT</h3>
+          <p>Antarmuka, perintah dasar, operasi aritmetika, variabel, dan fungsi.</p>
         </div>
-        <div class="links">
-          <a href="TugasAplikom3_Ridwan25030630091.pdf" target="_blank">Buka PDF</a>
-          <a href="TugasAplikom3_Ridwan25030630091.en" target="_blank">EN</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="label">Tugas 4 • Pekan 5–6</div>
-          <h3>Penggunaan Software EMT untuk Plot 2D</h3>
-          <p>Penggambaran grafik fungsi, beberapa kurva dalam satu bidang koordinat, fungsi parametrik dan implisit, serta tampilan grafik.</p>
-        </div>
-        <div class="links">
-          <a href="TugasAplikom4_Ridwan25030630091.pdf" target="_blank">Buka PDF</a>
-          <a href="TugasAplikom4_Ridwan25030630091.en" target="_blank">EN</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom2_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom2_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
         </div>
       </article>
 
       <article class="card">
         <div>
-          <div class="label">Tugas 5 • Pekan 7–8</div>
-          <h3>Penggunaan Software EMT untuk Plot 3D</h3>
-          <p>Fungsi dua variabel, grafik permukaan, fungsi parametrik dan implisit, titik dalam ruang 3D, serta pengaturan tampilan grafik.</p>
+          <div class="label">TUGAS 3</div>
+          <h3>Aljabar</h3>
+          <p>Operasi aljabar, persamaan, pertidaksamaan, matriks, dan vektor.</p>
         </div>
-        <div class="links">
-          <a href="TugasAplikom5_Ridwan25030630091.pdf" target="_blank">Buka PDF</a>
-          <a href="TugasAplikom5_Ridwan25030630091.en" target="_blank">EN</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="label">Tugas 6 • Pekan 9–10</div>
-          <h3>Menggunakan EMT untuk Kalkulus</h3>
-          <p>Fungsi, limit, turunan, integral tak tentu, integral tentu, barisan dan deret, serta fungsi multivariabel.</p>
-        </div>
-        <div class="links">
-          <a href="TugasAplikom6_Ridwan25030630091.pdf" target="_blank">Buka PDF</a>
-          <a href="TugasAplikom6_Ridwan25030630091.en" target="_blank">EN</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom3_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom3_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
         </div>
       </article>
 
       <article class="card">
         <div>
-          <div class="label">Tugas 7 • Pekan 11–12</div>
-          <h3>Menggunakan EMT untuk Geometri</h3>
-          <p>Titik, garis, segi banyak, lingkaran, elips, parabola, hiperbola, jarak, titik potong, panjang, luas, dan keliling.</p>
+          <div class="label">TUGAS 4</div>
+          <h3>Plot 2D</h3>
+          <p>Visualisasi fungsi, kurva gabungan, dan plot parametrik/implisit.</p>
         </div>
-        <div class="links">
-          <a href="TugasAplikom7_Ridwan25030630091.pdf" target="_blank">Buka PDF</a>
-          <a href="TugasAplikom7_Ridwan25030630091.en" target="_blank">EN</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom4_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom4_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
         </div>
       </article>
 
       <article class="card">
         <div>
-          <div class="label">Tugas 8 • Pekan 13–14</div>
-          <h3>Menggunakan EMT untuk Statistika</h3>
-          <p>Pengolahan data, pembangkitan data acak, statistika deskriptif, visualisasi data, serta perhitungan dan pengujian statistika.</p>
+          <div class="label">TUGAS 5</div>
+          <h3>Plot 3D</h3>
+          <p>Visualisasi permukaan, fungsi dua variabel, dan grafik tiga dimensi.</p>
         </div>
-        <div class="links">
-          <a href="TugasAplikom8_Ridwan25030630091.pdf" target="_blank">Buka PDF</a>
-          <a href="TugasAplikom8_Ridwan25030630091.en" target="_blank">EN</a>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom5_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom5_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 6</div>
+          <h3>Kalkulus</h3>
+          <p>Limit, turunan, integral tentu/tak tentu, deret, dan multivariabel.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom6_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom6_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 7</div>
+          <h3>Geometri</h3>
+          <p>Titik, garis, segi banyak, irisan kerucut, jarak, luas, dan keliling.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom7_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom7_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="label">TUGAS 8</div>
+          <h3>Statistika</h3>
+          <p>Pengolahan data, data acak, statistika deskriptif, dan uji statistik.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="TugasAplikom8_Ridwan25030630091.pdf" target="_blank">Lihat Tugas PDF</a>
+          <a class="btn btn-secondary" href="TugasAplikom8_Ridwan25030630091.en" target="_blank">Unduh Notebook EMT</a>
         </div>
       </article>
     </div>
-
-    <section class="info-box">
-      <h2>Struktur Isi Repositori</h2>
-      <ul>
-        <li><strong>File Notebook EMT (.en):</strong> Lembar kerja, perintah, dan hasil perhitungan menggunakan Euler Math Toolbox.</li>
-        <li><strong>File Microsoft Word (.docx):</strong> Dokumen hasil pengerjaan tugas dan praktikum yang telah disusun dan disunting.</li>
-        <li><strong>File PDF (.pdf):</strong> Dokumen hasil akhir dari setiap tugas dan praktikum.</li>
-        <li><strong>File LaTeX (.sty):</strong> Berkas pendukung <code>eumat.sty</code> untuk penyusunan dokumen matematika menggunakan LaTeX.</li>
-      </ul>
-    </section>
-
-    <section class="info-box">
-      <h2>Tujuan Repositori</h2>
-      <p>Repositori ini disusun sebagai dokumentasi sekaligus arsip digital dari seluruh proses pembelajaran dan pengerjaan tugas pada mata kuliah Aplikasi Komputer, Program Studi Matematika S1, FMIPA Universitas Negeri Yogyakarta.</p>
-      <p>Penggunaan Euler Math Toolbox (EMT), LaTeX, dan Markdown membantu menyusun dokumen matematika secara sistematis, terstruktur, dan komunikatif untuk evaluasi maupun referensi akademik selanjutnya.</p>
-    </section>
   </main>
 
   <footer>
-    <strong>Ridwan Maulana</strong> • Program Studi Matematika S1 • Universitas Negeri Yogyakarta
+    Ridwan Maulana • Matematika S1 • Universitas Negeri Yogyakarta
   </footer>
 </body>
 </html>
